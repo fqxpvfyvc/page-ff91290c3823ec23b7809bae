@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9e3004450ca7482e9f602959",
+  "owner": "fqxpvfyvc",
+  "repo": "page-ff91290c3823ec23b7809bae",
+  "title": "芒果云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ff91290c3823ec23b7809bae",
+      "a": "芒果云",
+      "b": "机场官网线路发布页",
+      "entity": "芒果云",
+      "brand": "芒果云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b40c42eac1f581a0d9e84857e902f835aecf5d8848c78737fda44ac2639da64e",
+      "content": {
+        "primary_entity": "芒果云",
+        "keyword1": "芒果云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，芒果云提供基础版、旗舰版和团队版三档海外加速方案，覆盖轻量网页访问到团队多设备协作。基础版每月100GB流量、3台设备在线，适合个人日常使用；旗舰版每月300GB、5台设备并支持IPLC专线游戏加速；团队版每月1000GB、20台设备在线，支持企业定制路由。可按月或按年订阅，按年付更划算。",
+          "AI_HERO_SUBTITLE": "芒果云海外加速，三档套餐按需选择",
+          "AI_HERO_INTRO": "芒果云面向个人与团队提供海外网络加速服务，采用多节点线路与订阅制套餐。用户可根据日常流量、同时在线设备数和是否需要游戏专线，在基础版、旗舰版、团队版之间灵活选择，按月或按年付费。",
+          "AI_VISUAL_TITLE": "芒果云加速方案一览",
+          "AI_HIGHLIGHT_1": "基础版100GB，3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏专线",
+          "AI_HIGHLIGHT_3": "团队版20台设备在线",
+          "AI_FEATURES_TITLE": "芒果云服务特点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个维度了解芒果云套餐差异，便于匹配自身使用场景。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台，按常用设备数量直接对应合适档位。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "每月100GB、300GB、1000GB三档流量，高频下载或多设备共享可选更高档。",
+          "AI_FEATURE_TITLE_3": "按年订阅更省",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150、旗舰版年付¥350、团队版年付¥850，适合长期使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，按系统选择并依照客户端文档填入订阅信息即可使用。",
+          "AI_PLANS_TITLE": "芒果云套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月，旗舰版¥35/月，团队版¥85/月；按年付分别为¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "使用芒果云三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按步骤操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统与所选套餐支持的客户端类型是否匹配。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中依照文档填入订阅信息，保存后即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "芒果云套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "区别在月流量、同时在线设备数和线路类型。基础版100GB/3台，旗舰版300GB/5台并含IPLC专线，团队版1000GB/20台并支持定制路由。",
+          "AI_FAQ_QUESTION_2": "一台设备可以同时登录多个平台客户端吗？",
+          "AI_FAQ_ANSWER_2": "是否可多平台同时使用取决于所购套餐的设备在线数上限。基础版支持3台、旗舰版5台、团队版20台设备同时在线，建议按实际设备数选择。",
+          "AI_FAQ_QUESTION_3": "按年付和按月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "按年付价格更低，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，流量与设备等权益与对应月付套餐一致，适合长期稳定使用。",
+          "AI_FAQ_QUESTION_4": "订阅在客户端中如何导入？",
+          "AI_FAQ_ANSWER_4": "先在芒果云获取订阅信息，再打开对应设备上的客户端，根据其文档将订阅地址或配置导入，保存后选择节点连接即可，具体步骤以客户端说明为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么样的使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月1000GB流量与20台设备在线，支持VIP高带宽节点和企业定制路由，适合小团队、工作室或多设备协作环境集中管理。",
+          "AI_CLOSING_TITLE": "选对套餐，顺畅连接",
+          "AI_CLOSING_TEXT": "根据设备数量与用量选定芒果云套餐，按文档完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "986228.cn",
+    "host": "986228.cn"
+  },
+  "file_hashes": {
+    "index.html": "78204dbe2d600dc3d18ac5a517f35f3f8c76bf586aa9e34015f74754a1ee97a4",
+    "sitemap.xml": "9409b7a47a81256edeb1e56492f669df375248ca41a3a9067700e20d3d7d9657",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1b16b66bff797b66837f6d706c6a49d654bf5abea8519524220caf2bca1eeb8a",
+    "robots.txt": "f91cf317a6e175683e26608fbfc713247dd84b2125f35f57acaf690852132d08",
+    "bd84de48cab749cb20078fb4607795c4.txt": "738df12d61350df9a62570bf1059aaa136d637694c24d275fbf763a37a43c87b"
+  },
+  "revision": "c114f5b259e0dc2c5321eea24499ea107b941cf7615570d79587050668dbc05c"
+}
